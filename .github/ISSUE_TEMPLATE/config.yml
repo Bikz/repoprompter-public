@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 📧 Email Support
+    url: mailto:support@repoprompter.com
+    about: Contact us directly for private support issues or licensing questions
+  - name: 📚 Documentation
+    url: https://repoprompter.com
+    about: Check our official website and documentation for guides and tutorials
+  - name: 🔧 Troubleshooting
+    url: https://repoprompter.com/blog
+    about: Visit our blog for troubleshooting guides and tips

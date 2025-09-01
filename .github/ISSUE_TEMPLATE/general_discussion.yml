@@ -1,0 +1,47 @@
+name: 💬 General Discussion
+description: Ask questions, share ideas, or start a general discussion about RepoPrompter
+title: "[Discussion] "
+labels: ["discussion", "question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this template for questions, general discussions, or feedback that doesn't fit into bug reports or feature requests.
+
+  - type: dropdown
+    id: discussion-type
+    attributes:
+      label: Discussion Type
+      description: What type of discussion is this?
+      options:
+        - Question about usage
+        - General feedback
+        - Idea or suggestion
+        - Integration question
+        - Performance discussion
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: discussion-content
+    attributes:
+      label: Discussion Topic
+      description: Please describe your question, idea, or topic for discussion
+      placeholder: What would you like to discuss?
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Context (Optional)
+      description: Any additional context that might be helpful for the discussion
+      placeholder: Additional background information, use case, environment details, etc.
+
+  - type: textarea
+    id: goals
+    attributes:
+      label: What are you trying to achieve? (Optional)
+      description: If this is a usage question, what's your end goal?
+      placeholder: What are you ultimately trying to accomplish?
